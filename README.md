@@ -1,3 +1,4 @@
+```
 virus_diag/
 ├── data/patient_data.csv          données patients déjà préparées (300)
 ├── core/
@@ -17,3 +18,4 @@ virus_diag/
 ├── app/
 │   └── interface_clinique.py      ClinicalPredictor (interface médecins)
 └── main.py                        utilise VirusModelBuilder pour lancer le pipeline
+```
